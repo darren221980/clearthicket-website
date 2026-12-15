@@ -31,3 +31,8 @@ Android users weighing up an app, often on their phone and often coming from a P
 
 ## Off limits
 - None stated yet.
+
+## Accepted (2026-12-15)
+- `outline: none` on `main:focus` (style.css, breatherun/style.css): skip-link target, not a control. Darren, 2026-12-15.
+- `margin-right:4px` RTL hit: English-only site.
+- Hobnote privacy wording: the 5 free cloud AI imports go straight from the phone to Google Gemini, no Clear Thicket server. So "no backend servers" in hobnote/privacy.html is true. Darren, 2026-12-15.
