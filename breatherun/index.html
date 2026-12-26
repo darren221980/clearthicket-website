@@ -6,10 +6,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <!-- Marks the document as scripted before first paint. Every
-         hidden-until-revealed rule in style.css is scoped to .js,
-         so with JavaScript off the page renders in full. -->
-
     <script>document.documentElement.classList.add("js");</script>
 
     <title>BreatheRun | Audio-Guided Breathing for Better Running</title>
@@ -149,7 +145,7 @@
                 "name": "Does the app work offline?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "Most running features work without an internet connection. GPS tracking continues while you're out on your run."
+                    "text": "Most running features work without an internet connection. GPS tracking continues while you’re out on your run."
                 }
             },
             {
@@ -176,13 +172,15 @@
 
 <nav>
 
-<div style="display: flex; align-items: center; gap: 16px;"><a href="../index.html" class="studio-pill">← Clear Thicket Studio</a><a href="index.html" class="logo">
+<div class="brand-lockup"><a href="../index.html" class="studio-pill">Clear Thicket Studio</a><a href="index.html" class="logo">
 
 <img src="images/brand/logo-horizontal.svg"
      width="133" height="38"
      alt="BreatheRun">
 
 </a>
+
+</div>
 
 <button class="nav-toggle"
         type="button"
@@ -222,33 +220,23 @@
 
 <section class="hero reveal">
 
-<div class="container">
-
-<div class="badge">
-
-Audio Guided Running Coach
-
-</div>
+<div class="container hero-layout">
+<div class="hero-copy">
 
 <h1>
 
-Running is hard enough.<br>
-<br>
-Breathing shouldn't be.
+Running is hard enough. Breathing shouldn’t be.
 
 </h1>
 
 <p>
 
-BreatheRun combines guided breathing, GPS tracking and
-simple audio coaching to help runners build confidence,
-improve endurance and enjoy every run.
+Guided breathing, GPS tracking and audio coaching for more confident runs.
 
 </p>
 
 <p class="availability">
 
-<span class="material-symbols-rounded" aria-hidden="true">check_circle</span>
 Available now on Google Play
 
 </p>
@@ -270,13 +258,9 @@ See the app
 
 </div>
 
-<div class="scroll-down" aria-hidden="true">
-
-↓
-
 </div>
 
-<div class="hero-phone">
+<figure class="hero-screen">
 
 <picture>
 
@@ -289,8 +273,8 @@ See the app
      alt="The BreatheRun home screen, showing today's breathing session and this week's running totals.">
 
 </picture>
-
-</div>
+<figcaption>Audio-guided running coach</figcaption>
+</figure>
 
 </div>
 
@@ -302,26 +286,21 @@ See the app
 
 <section id="built-for" class="built-for reveal">
 
-    <div class="container">
+    <div class="container section-layout">
+<div class="section-intro">
 
         <h2 class="section-title">
             Built for every step of your running journey
         </h2>
 
         <p class="section-subtitle">
-            Whether you're lacing up for the first time or returning after a break,
-            BreatheRun helps you find a comfortable rhythm and enjoy running again.
+            For first runs and returns after a break, BreatheRun helps you find a comfortable rhythm and enjoy running again.
         </p>
 
-        <div class="built-grid">
+        </div>
+<div class="built-grid">
 
             <article class="built-card fade-up">
-
-                <div class="built-icon">
-                    <span class="material-symbols-rounded" aria-hidden="true">
-                    directions_run
-                    </span>
-                </div>
 
                 <h3>New Runners</h3>
 
@@ -334,12 +313,6 @@ See the app
 
             <article class="built-card fade-up delay-1">
 
-                <div class="built-icon">
-                    <span class="material-symbols-rounded" aria-hidden="true">
-                    replay
-                    </span>
-                </div>
-
                 <h3>Returning Runners</h3>
 
                 <p>
@@ -351,12 +324,6 @@ See the app
 
             <article class="built-card fade-up delay-2">
 
-                <div class="built-icon">
-                    <span class="material-symbols-rounded" aria-hidden="true">
-                    air
-                    </span>
-                </div>
-
                 <h3>Better Breathing</h3>
 
                 <p>
@@ -367,12 +334,6 @@ See the app
             </article>
 
             <article class="built-card fade-up delay-3">
-
-                <div class="built-icon">
-                    <span class="material-symbols-rounded" aria-hidden="true">
-                    headphones
-                    </span>
-                </div>
 
                 <h3>Audio Guidance</h3>
 
@@ -396,22 +357,21 @@ See the app
 
 <section id="features" class="features reveal">
 
-    <div class="container">
+    <div class="container section-layout">
+<div class="section-intro">
 
         <h2 class="section-title">
             Everything you need for calmer, more enjoyable runs
         </h2>
 
         <p class="section-subtitle">
-            BreatheRun keeps things simple. No complicated dashboards, just the tools
-            that help you stay consistent.
+            Simple tools help you stay consistent.
         </p>
 
-        <div class="feature-grid">
+        </div>
+<div class="feature-grid">
 
             <article class="feature">
-
-                <div class="feature-number" aria-hidden="true">1</div>
 
                 <h3>Guided Breathing</h3>
 
@@ -424,8 +384,6 @@ See the app
 
             <article class="feature">
 
-                <div class="feature-number" aria-hidden="true">2</div>
-
                 <h3>GPS Run Tracking</h3>
 
                 <p>
@@ -437,8 +395,6 @@ See the app
 
             <article class="feature">
 
-                <div class="feature-number" aria-hidden="true">3</div>
-
                 <h3>Progress Tracking</h3>
 
                 <p>
@@ -449,8 +405,6 @@ See the app
             </article>
 
             <article class="feature">
-
-                <div class="feature-number" aria-hidden="true">4</div>
 
                 <h3>Simple Experience</h3>
 
@@ -486,22 +440,7 @@ Powerful when it matters.
 
 <div class="showcase">
 
-<div class="phone phone-main">
-
-<picture>
-
-<source srcset="images/run.webp" type="image/webp">
-
-<img src="images/run.png"
-     width="720" height="1600"
-     loading="lazy" decoding="async"
-     alt="The run screen, ready to start a guided session.">
-
-</picture>
-
-</div>
-
-<div class="phone phone-left">
+<figure class="screen-shot">
 
 <picture>
 
@@ -513,25 +452,10 @@ Powerful when it matters.
      alt="The welcome screen introducing BreatheRun.">
 
 </picture>
+<figcaption>Welcome screen</figcaption>
+</figure>
 
-</div>
-
-<div class="phone phone-right">
-
-<picture>
-
-<source srcset="images/progress.webp" type="image/webp">
-
-<img src="images/progress.png"
-     width="720" height="1600"
-     loading="lazy" decoding="async"
-     alt="The progress screen, where your recent runs and breathing insights build up over time.">
-
-</picture>
-
-</div>
-
-<div class="phone phone-bottom">
+<figure class="screen-shot">
 
 <picture>
 
@@ -543,8 +467,38 @@ Powerful when it matters.
      alt="The programmes screen, showing the beginner breathing rhythm.">
 
 </picture>
+<figcaption>Breathing programmes</figcaption>
+</figure>
 
-</div>
+<figure class="screen-shot">
+
+<picture>
+
+<source srcset="images/run.webp" type="image/webp">
+
+<img src="images/run.png"
+     width="720" height="1600"
+     loading="lazy" decoding="async"
+     alt="The run screen, ready to start a guided session.">
+
+</picture>
+<figcaption>Guided run</figcaption>
+</figure>
+
+<figure class="screen-shot">
+
+<picture>
+
+<source srcset="images/progress.webp" type="image/webp">
+
+<img src="images/progress.png"
+     width="720" height="1600"
+     loading="lazy" decoding="async"
+     alt="The progress screen, where your recent runs and breathing insights build up over time.">
+
+</picture>
+<figcaption>Progress</figcaption>
+</figure>
 
 </div>
 
@@ -558,7 +512,8 @@ Powerful when it matters.
 
 <section class="privacy reveal">
 
-    <div class="container">
+    <div class="container section-layout">
+<div class="section-intro">
 
         <h2 class="section-title">
             Your privacy comes first
@@ -569,14 +524,16 @@ Powerful when it matters.
             We only use the permissions needed to deliver the features you choose.
         </p>
 
-        <div class="privacy-grid">
+        </div>
+<div class="privacy-content">
+<div class="privacy-grid">
 
             <article class="privacy-card">
 
                 <h3>Location During Runs</h3>
 
                 <p>
-                    GPS is only used while you're recording a run so we can calculate
+                    GPS is only used while you’re recording a run so we can calculate
                     your route, distance and pace.
                 </p>
 
@@ -587,7 +544,7 @@ Powerful when it matters.
                 <h3>Your Data Stays Yours</h3>
 
                 <p>
-                    Your run history is stored on your device. We don't sell your data
+                    Your run history is stored on your device. We don’t sell your data
                     or build advertising profiles.
                 </p>
 
@@ -613,6 +570,7 @@ Powerful when it matters.
             </a>
 
         </div>
+</div>
 
     </div>
 
@@ -628,7 +586,8 @@ Powerful when it matters.
 
 <section class="faq reveal">
 
-    <div class="container">
+    <div class="container section-layout">
+<div class="section-intro">
 
         <h2 class="section-title">
             Frequently Asked Questions
@@ -638,7 +597,8 @@ Powerful when it matters.
             A few common questions before you head out for your next run.
         </p>
 
-        <div class="faq-container">
+        </div>
+<div class="faq-container">
 
             <details class="faq-item">
 
@@ -674,7 +634,7 @@ Powerful when it matters.
 
                 <div class="faq-answer">
                     Most running features work without an internet connection.
-                    GPS tracking continues while you're out on your run.
+                    GPS tracking continues while you’re out on your run.
                 </div>
 
             </details>

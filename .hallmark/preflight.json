@@ -1,0 +1,12 @@
+{
+  "scanned": "2026-12-26",
+  "findings": {
+    "framework": "Static HTML, CSS and JavaScript; no build step (README.md)",
+    "fonts": "Manrope, as linked in index.html and declared in the previous style.css",
+    "palette": "Forest theme on the studio, Ocean for BreatheRun, named app themes on individual policy pages (themes.css)",
+    "motion": "IntersectionObserver reveal and native mobile navigation (script.js; breatherun/script.js)",
+    "material": "Existing app logos, feature graphics, store screenshots, app descriptions and legal copy"
+  },
+  "preserve": ["Brand logos and palettes", "Manrope", "Every route and link", "Privacy and support facts", "JavaScript hooks"],
+  "introduce": ["Editorial catalogue", "Product screenshot stages", "Ruled support and policy layouts", "Shared tokens and controls"]
+}

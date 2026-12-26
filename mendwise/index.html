@@ -33,6 +33,7 @@
 
     <link rel="stylesheet" href="../themes.css">
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../app-showcase.css">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -60,25 +61,26 @@
     </script>
 </head>
 
-<body>
+<body class="app-showcase app-mendwise">
 
 <a href="#main" class="skip-link">Skip to content</a>
 
 <header>
     <div class="container">
         <nav>
-            <div style="display: flex; align-items: center; gap: 16px;">
+            <div class="app-brand-group">
                 <a href="../index.html" class="studio-pill" title="Return to Clear Thicket Studio">
-                    ← Clear Thicket Studio
+                    Clear Thicket Studio
                 </a>
-                <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
-                    <img src="images/mendwise-icon-512.png" width="34" height="34" style="border-radius: 8px;" alt="Mendwise Icon">
-                    <span style="font-size: 1.3rem; font-weight: 800; color: #FFFFFF;">Mend<span style="color: var(--primary);">wise</span></span>
+                <a href="index.html" class="logo">
+                    <img src="images/mendwise-icon-512.png" width="34" height="34" alt="Mendwise Icon">
+                    <span class="app-wordmark">Mendwise</span>
                 </a>
             </div>
 
             <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
-                <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+                <svg class="nav-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path class="nav-icon-menu" d="M4 7h16M4 12h16M4 17h16"/><path class="nav-icon-close" d="M6 6l12 12M18 6L6 18"/></svg>
+                <span class="material-symbols-rounded" aria-hidden="true" hidden>menu</span>
             </button>
 
             <ul id="primary-nav">
@@ -96,110 +98,85 @@
 <main id="main" tabindex="-1">
 
     <!-- HERO -->
-    <section class="hero reveal">
-        <div class="container">
-            <div class="badge">
-                AI Home Repair Companion
+    <section class="hero app-hero">
+        <div class="container app-hero-layout">
+            <div class="app-hero-copy">
+                <h1>Snap it.<br>Understand it.<br>Fix it.</h1>
+                <p class="app-hero-lead">Photograph a problem and get tools, steps and costs.</p>
+                <ul class="app-availability" aria-label="Availability">
+                    <li>Coming soon to Google Play</li>
+                    <li>No account</li>
+                    <li>No subscriptions</li>
+                </ul>
+                <div class="buttons">
+                    <a href="#how-it-works" class="btn btn-primary">
+                        How it Works
+                    </a>
+                    <a href="#features" class="btn btn-secondary">
+                        See Features
+                    </a>
+                </div>
             </div>
-
-            <h1>
-                A handyman in your pocket. Snap it, understand it, fix it.
-            </h1>
-
-            <p>
-                Photograph a leaking pipe, cracked wall, faulty switch, or squeaky hinge. Mendwise tells you what's wrong,
-                which tools you need, how to fix it step by step, and what it should cost, whether you do it yourself or call a tradesperson.
-            </p>
-
-            <p class="availability">
-                <span class="material-symbols-rounded" aria-hidden="true">schedule</span>
-                Coming Soon to Google Play · No Account · Zero Subscriptions
-            </p>
-
-            <div class="buttons">
-                <a href="#how-it-works" class="btn btn-primary">
-                    How it Works
-                </a>
-                <a href="#features" class="btn btn-secondary">
-                    See Features
-                </a>
-            </div>
-
-            <div class="scroll-down" aria-hidden="true">↓</div>
+            <figure class="app-hero-art app-hero-mark">
+                <img src="images/mendwise-icon-512.png" width="512" height="512" fetchpriority="high" alt="">
+            </figure>
         </div>
     </section>
 
     <!-- CORE FEATURES -->
-    <section id="features" class="reveal pt-4 pb-4">
+    <section id="features" class="app-section reveal">
         <div class="container">
-            <div class="section-header text-center">
-                <span class="app-category">Everyday Home Repairs</span>
-                <h2 style="font-size: 2.4rem; font-weight: 800; margin-top: 8px;">Everything You Need Before You Pick Up a Tool</h2>
+            <div class="app-section-heading">
+                <h2>Before you pick up a tool</h2>
+                <p class="app-section-intro">Photograph a leaking pipe, cracked wall, faulty switch, or squeaky hinge. Mendwise tells you what's wrong,
+                which tools you need, how to fix it step by step, and what it should cost, whether you do it yourself or call a tradesperson.</p>
             </div>
 
-            <div class="philosophy-grid">
+            <div class="app-feature-rows">
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">photo_camera</span>
-                    </div>
-                    <h3 class="philosophy-title">Photo Diagnosis</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Photo Diagnosis</h3>
+                    <p class="app-feature-description">
                         Take a photo or pick one from your gallery. Google Gemini identifies the problem, the likely cause,
                         and sorts it into plumbing, electrical, walls, carpentry, appliances, HVAC, painting, or general.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">handyman</span>
-                    </div>
-                    <h3 class="philosophy-title">Tools & Step-by-Step Guide</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Tools & Step-by-Step Guide</h3>
+                    <p class="app-feature-description">
                         Get a complete tools and materials list, numbered repair steps in plain English,
                         and a difficulty rating from Easy to Professional Recommended.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">health_and_safety</span>
-                    </div>
-                    <h3 class="philosophy-title">Safety Warnings</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Safety Warnings</h3>
+                    <p class="app-feature-description">
                         Every guide flags the precautions that matter, like shutting off the water supply,
                         switching off at the breaker, or wearing protective gear.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">calculate</span>
-                    </div>
-                    <h3 class="philosophy-title">DIY vs. Pro Cost Estimates</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">DIY vs. Pro Cost Estimates</h3>
+                    <p class="app-feature-description">
                         See estimated material costs next to a typical tradesperson quote, in GBP, USD, EUR, CAD, AUD, or JPY.
                         You can edit both estimates before saving.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">checklist</span>
-                    </div>
-                    <h3 class="philosophy-title">Workshop Project Tracker</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Workshop Project Tracker</h3>
+                    <p class="app-feature-description">
                         Keep every repair in one place. Tick off steps as you go, filter by category,
                         mark jobs complete, and share or export a guide as a PDF.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">notifications_active</span>
-                    </div>
-                    <h3 class="philosophy-title">Maintenance Reminders</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Maintenance Reminders</h3>
+                    <p class="app-feature-description">
                         Battery-friendly daily checks remind you about recurring jobs like filter changes,
                         seal inspections, and smoke alarm tests.
                     </p>
@@ -210,96 +187,80 @@
     </section>
 
     <!-- HOW IT WORKS -->
-    <section id="how-it-works" class="reveal pt-4 pb-4" style="background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <section id="how-it-works" class="app-section reveal">
         <div class="container">
-            <div class="section-header text-center">
-                <span class="app-category">How it Works</span>
-                <h2 style="font-size: 2.4rem; font-weight: 800; margin-top: 8px;">From Problem to Fixed in Four Steps</h2>
+            <div class="app-section-heading">
+                <h2>Four steps to a repair</h2>
             </div>
 
-            <div class="philosophy-grid">
+            <div class="app-feature-rows">
 
-                <div class="philosophy-card fade-up">
-                    <span class="status-badge status-live">Step 1</span>
-                    <h3 class="philosophy-title" style="margin-top: 12px;">Snap the Problem</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Step 1. Snap the Problem</h3>
+                    <p class="app-feature-description">
                         Photograph the drip, crack, or broken fixture. Add a short note if you want to give extra context.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <span class="status-badge status-live">Step 2</span>
-                    <h3 class="philosophy-title" style="margin-top: 12px;">Review the Diagnosis</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Step 2. Review the Diagnosis</h3>
+                    <p class="app-feature-description">
                         Check the issue, cause, tools, steps, safety notes, and cost estimates. Edit anything before you save it.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <span class="status-badge status-live">Step 3</span>
-                    <h3 class="philosophy-title" style="margin-top: 12px;">Work Through the Checklist</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Step 3. Work Through the Checklist</h3>
+                    <p class="app-feature-description">
                         Follow the numbered steps and tick each one off. A progress bar shows how far through the job you are.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <span class="status-badge status-live">Step 4</span>
-                    <h3 class="philosophy-title" style="margin-top: 12px;">Mark it Done</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Step 4. Mark it Done</h3>
+                    <p class="app-feature-description">
                         Move the project to Completed and keep it as a record of what you fixed and how.
                     </p>
                 </div>
 
             </div>
 
-            <div class="fade-up" style="max-width: 760px; margin: 40px auto 0; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; display: flex; gap: 14px; align-items: flex-start;">
-                <span class="material-symbols-rounded" aria-hidden="true" style="color: var(--primary);">info</span>
-                <p style="color: var(--text-secondary); line-height: 1.7; font-size: 0.95rem;">
+            <aside class="app-safety-note fade-up">
+                <p>
                     Mendwise gives guidance, not a professional inspection. For gas, mains electrics, structural work,
                     or anything you're unsure about, use a qualified tradesperson.
                 </p>
-            </div>
+            </aside>
         </div>
     </section>
 
     <!-- PRIVACY -->
-    <section class="reveal pt-4 pb-4">
+    <section class="app-section reveal">
         <div class="container">
-            <div class="section-header text-center">
-                <span class="app-category">Private by Design</span>
-                <h2 style="font-size: 2.4rem; font-weight: 800; margin-top: 8px;">Your Home Stays Your Business</h2>
+            <div class="app-section-heading">
+                <h2>Your home stays your business</h2>
             </div>
 
-            <div class="philosophy-grid">
+            <div class="app-feature-rows">
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">no_accounts</span>
-                    </div>
-                    <h3 class="philosophy-title">No Account, No Ads, No Analytics</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">No Account, No Ads, No Analytics</h3>
+                    <p class="app-feature-description">
                         Nothing to sign up for and nothing tracking you. Your projects, checklists, and photos are stored only on your phone.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">key</span>
-                    </div>
-                    <h3 class="philosophy-title">Your Own Free Gemini Key</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Your Own Free Gemini Key</h3>
+                    <p class="app-feature-description">
                         Add your own free Google Gemini API key. It's encrypted with Android Keystore,
                         and photos go straight from your phone to Google, never through our servers.
                     </p>
                 </div>
 
-                <div class="philosophy-card fade-up">
-                    <div class="philosophy-icon">
-                        <span class="material-symbols-rounded">backup</span>
-                    </div>
-                    <h3 class="philosophy-title">Backup & Restore</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row fade-up">
+                    <h3 class="app-feature-title">Backup & Restore</h3>
+                    <p class="app-feature-description">
                         Export your whole workshop, photos included, as a single file you control,
                         and restore it on a new phone with nothing missing.
                     </p>
@@ -310,38 +271,34 @@
     </section>
 
     <!-- PRICING -->
-    <section id="pricing" class="reveal pt-4 pb-4" style="background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
-        <div class="container" style="max-width: 860px;">
-            <div class="section-header text-center">
-                <span class="app-category">Honest Monetization</span>
-                <h2 style="font-size: 2.4rem; font-weight: 800; margin-top: 8px;">Pay Once, Keep Forever</h2>
-                <p style="color: var(--text-secondary); margin-top: 12px;">
+    <section id="pricing" class="app-section reveal">
+        <div class="container">
+            <div class="app-section-heading">
+                <h2>Pay once, keep forever</h2>
+                <p>
                     No subscriptions. No selling your details to local contractors. No dark patterns.
                 </p>
             </div>
 
-            <div style="background: var(--surface); border: 2px solid var(--primary); border-radius: var(--radius-lg); padding: 40px; margin-top: 32px; box-shadow: var(--shadow);">
-                <div style="border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 24px;">
-                    <h3 style="font-size: 1.8rem; font-weight: 800; color: var(--text);">Mendwise Pro</h3>
-                    <p style="color: var(--text-muted); font-size: 0.95rem;">Single one-time lifetime unlock</p>
+            <div class="app-price-layout">
+                <div class="app-price-header">
+                    <h3>Mendwise Pro</h3>
+                    <p>One-time purchase for lifetime access</p>
                 </div>
 
-                <ul class="app-features-list" style="margin-bottom: 32px;">
+                <ul class="app-features-list">
                     <li>
-                        <span class="material-symbols-rounded">check_circle</span>
                         <strong>5 Free Diagnoses:</strong> Try Mendwise properly before deciding anything.
                     </li>
                     <li>
-                        <span class="material-symbols-rounded">check_circle</span>
-                        <strong>Unlimited Diagnoses:</strong> One purchase unlocks unlimited diagnoses with your own Gemini key.
+                        <strong>Unlimited Diagnoses:</strong> One purchase gives you unlimited diagnoses with your own Gemini key.
                     </li>
                     <li>
-                        <span class="material-symbols-rounded">check_circle</span>
                         <strong>Free Forever:</strong> Your saved projects, checklists, reminders, and backups never get locked.
                     </li>
                 </ul>
 
-                <p style="text-align: center; color: var(--text-muted); font-size: 0.9rem;">
+                <p>
                     Available via in-app purchase processed securely by Google Play Billing.
                 </p>
             </div>
@@ -349,43 +306,42 @@
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="reveal pt-4 pb-4">
-        <div class="container" style="max-width: 860px;">
-            <div class="section-header text-center">
-                <span class="app-category">Common Questions</span>
-                <h2 style="font-size: 2.4rem; font-weight: 800; margin-top: 8px;">Frequently Asked Questions</h2>
+    <section id="faq" class="app-section reveal">
+        <div class="container">
+            <div class="app-section-heading">
+                <h2>Questions about Mendwise</h2>
             </div>
 
-            <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 32px;">
-                <details style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 24px;">
-                    <summary style="font-weight: 700; font-size: 1.05rem; cursor: pointer; color: var(--text);">Why do I need a Google Gemini API key?</summary>
-                    <p style="margin-top: 12px; color: var(--text-secondary); line-height: 1.7;">
+            <div class="app-faq-list">
+                <details>
+                    <summary>Why do I need a Google Gemini API key?</summary>
+                    <p>
                         Mendwise sends your photo directly from your phone to Google Gemini for analysis, so there's no middleman server.
                         Google's free tier covers everyday personal use. Create a key in about a minute at
-                        <a href="https://aistudio.google.com/" target="_blank" rel="noopener" style="color: var(--primary);">Google AI Studio</a>,
+                        <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>,
                         then paste it into Mendwise <strong>Settings</strong>.
                     </p>
                 </details>
 
-                <details style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 24px;">
-                    <summary style="font-weight: 700; font-size: 1.05rem; cursor: pointer; color: var(--text);">Can Mendwise tell me when to call a professional?</summary>
-                    <p style="margin-top: 12px; color: var(--text-secondary); line-height: 1.7;">
+                <details>
+                    <summary>Can Mendwise tell me when to call a professional?</summary>
+                    <p>
                         Yes. Jobs that aren't safe or sensible to DIY are rated <strong>Professional Recommended</strong>, and every guide includes safety warnings.
                         You can also set your DIY experience level in Settings so guides match your skills.
                     </p>
                 </details>
 
-                <details style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 24px;">
-                    <summary style="font-weight: 700; font-size: 1.05rem; cursor: pointer; color: var(--text);">How do I move my projects to a new phone?</summary>
-                    <p style="margin-top: 12px; color: var(--text-secondary); line-height: 1.7;">
+                <details>
+                    <summary>How do I move my projects to a new phone?</summary>
+                    <p>
                         Go to <strong>Settings &gt; Workshop backup &amp; restore</strong> and tap <strong>Export backup</strong>.
                         Save the file to Google Drive, Downloads, or an SD card, then use <strong>Restore</strong> on your new phone. Photos come with it.
                     </p>
                 </details>
 
-                <details style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 24px;">
-                    <summary style="font-weight: 700; font-size: 1.05rem; cursor: pointer; color: var(--text);">I reinstalled the app. How do I get Pro back?</summary>
-                    <p style="margin-top: 12px; color: var(--text-secondary); line-height: 1.7;">
+                <details>
+                    <summary>I reinstalled the app. How do I get Pro back?</summary>
+                    <p>
                         Sign in to Google Play with the same Google account you bought Pro with, open <strong>Settings</strong>, and tap <strong>Restore purchases</strong>.
                         There's no extra charge.
                     </p>
@@ -398,23 +354,23 @@
 
 <footer>
     <div class="container">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; padding: 40px 0; border-bottom: 1px solid var(--border);">
+        <div class="app-footer-main">
             <div>
-                <img src="images/mendwise-icon-512.png" width="40" height="40" style="border-radius: 10px;" alt="Mendwise Icon">
-                <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 8px;">
-                    Mendwise by Clear Thicket · Home repair diagnosis from a photo.
+                <img src="images/mendwise-icon-512.png" width="40" height="40" alt="Mendwise Icon">
+                <p>
+                    Mendwise by Clear Thicket. Home repair diagnosis from a photo.
                 </p>
             </div>
-            <ul style="display: flex; gap: 24px; list-style: none; flex-wrap: wrap;">
-                <li><a href="../index.html" style="color: var(--text-secondary); text-decoration: none;">Clear Thicket Studio</a></li>
-                <li><a href="index.html" style="color: var(--text-secondary); text-decoration: none;">Mendwise Home</a></li>
-                <li><a href="privacy.html" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a></li>
-                <li><a href="../contact.html" style="color: var(--text-secondary); text-decoration: none;">Contact</a></li>
+            <ul>
+                <li><a href="../index.html">Clear Thicket Studio</a></li>
+                <li><a href="index.html">Mendwise Home</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="../contact.html">Contact</a></li>
             </ul>
         </div>
-        <div style="padding: 24px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--text-muted); font-size: 0.82rem;">
+        <div class="app-footer-meta">
             <p>© 2026 Clear Thicket. All rights reserved.</p>
-            <p>Contact: <a href="mailto:contact@clearthicket.co.uk" style="color: var(--primary);">contact@clearthicket.co.uk</a></p>
+            <p>Contact: <a href="mailto:contact@clearthicket.co.uk">contact@clearthicket.co.uk</a></p>
         </div>
     </div>
 </footer>

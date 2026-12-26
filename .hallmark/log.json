@@ -1,0 +1,35 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "site",
+  "shape": "Catalogue",
+  "theme": "brand",
+  "axes": "dark/sans/green",
+  "hero": "Stage",
+  "nav": "edge-aligned",
+  "footer": "mast",
+  "imagery": "existing product screens and graphics",
+  "photos": [],
+  "entry": "split",
+  "fingerprint": [
+   "catalogue",
+   "stage",
+   "edge-aligned",
+   "mast",
+   "rows",
+   "real-app-artwork"
+  ],
+  "sections": [
+   "split hero",
+   "app catalogue",
+   "ruled principles",
+   "studio note",
+   "footer"
+  ],
+  "signature": "original Android app artwork and screens",
+  "waived": [],
+  "prompt": "Full redesign of Clear Thicket website using the existing brand",
+  "date": "2026-12-26"
+ }
+]

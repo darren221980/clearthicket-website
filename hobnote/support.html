@@ -30,20 +30,21 @@
 
     <link rel="stylesheet" href="../themes.css">
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../document.css">
 </head>
 
-<body>
+<body class="document-site">
 
 <a href="#main" class="skip-link">Skip to content</a>
 
 <header>
     <div class="container">
         <nav>
-            <div style="display: flex; align-items: center; gap: 16px;">
-                <a href="../index.html" class="studio-pill">← Clear Thicket Studio</a>
-                <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
-                    <img src="images/hobnote-icon-512.png" width="34" height="34" style="border-radius: 8px;" alt="Hobnote Icon">
-                    <span style="font-size: 1.3rem; font-weight: 800; color: #FFFFFF;">Hob<span style="color: var(--primary);">note</span></span>
+            <div class="app-brand">
+                <a href="../index.html" class="studio-pill">Clear Thicket Studio</a>
+                <a href="index.html" class="logo">
+                    <img src="images/hobnote-icon-512.png" width="34" height="34" alt="Hobnote Icon">
+                    <span>Hob<span>note</span></span>
                 </a>
             </div>
 
@@ -56,7 +57,7 @@
                 <li><a href="index.html#preview">Preview</a></li>
                 <li><a href="index.html#pricing">Pricing</a></li>
                 <li><a href="privacy.html">Privacy</a></li>
-                <li><a href="support.html" class="active" style="color: var(--primary);">Support</a></li>
+                <li><a href="support.html" class="active" aria-current="page">Support</a></li>
             </ul>
         </nav>
     </div>
@@ -64,24 +65,21 @@
 
 <main id="main" tabindex="-1">
 
-    <section class="reveal pt-4 pb-4">
-        <div class="container" style="max-width: 860px;">
-            <div class="badge">
-                Help & Troubleshooting
+    <section class="document-page reveal">
+        <div class="container">
+            <div class="document-heading">
+                <h1>Hobnote Support Center</h1>
+                <div class="document-intro">
+                    <p>Help & Troubleshooting</p>
+                    <p>Everything you need to set up smart recipe extractions, configure your free AI key, cook hands-free, and backup your culinary collection.</p>
+                </div>
             </div>
 
-            <h1 style="font-size: 2.6rem; font-weight: 800; margin: 16px 0 12px;">
-                Hobnote Support Center
-            </h1>
-            <p style="color: var(--text-secondary); font-size: 1.1rem; line-height: 1.7; margin-bottom: 36px;">
-                Everything you need to set up smart recipe extractions, configure your free AI key, cook hands-free, and backup your culinary collection.
-            </p>
-
             <!-- DIRECT CONTACT BOX -->
-            <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px; margin-bottom: 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px;">
+            <div class="document-contact">
                 <div>
-                    <h3 style="font-size: 1.3rem; font-weight: 800; margin-bottom: 6px;">Need personal assistance?</h3>
-                    <p style="color: var(--text-secondary); font-size: 0.95rem;">
+                    <h2>Need personal assistance?</h2>
+                    <p>
                         Reach out directly to developer Darren Bromwich. We typically reply within 24 hours.
                     </p>
                 </div>
@@ -91,79 +89,87 @@
             </div>
 
             <!-- SETUP GUIDES -->
-            <h2 style="font-size: 1.8rem; font-weight: 800; margin-bottom: 20px;">
+            <h2 class="document-group-title">
                 Setup & Guides
             </h2>
 
-            <div style="display: flex; flex-direction: column; gap: 20px; margin-bottom: 48px;">
-                
-                <div style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px;">
-                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; color: var(--text);">
+            <div class="document-rows">
+
+                <div class="document-row">
+                    <h3>
                         How to import recipes from Instagram, TikTok, or YouTube
                     </h3>
-                    <ol style="padding-left: 20px; color: var(--text-secondary); line-height: 1.7; display: flex; flex-direction: column; gap: 8px;">
-                        <li>While viewing any recipe video or post on Instagram, TikTok, or YouTube, tap the <strong>Share</strong> button.</li>
-                        <li>In the Android system share sheet, select <strong>Hobnote</strong>.</li>
-                        <li>Hobnote will automatically extract the ingredients, step-by-step directions, prep times, and servings into a clean, ad-free card.</li>
-                        <li>Alternatively, you can copy any recipe URL and tap <strong>"Import from URL"</strong> inside Hobnote.</li>
-                    </ol>
+                    <div class="document-copy">
+                        <ol>
+                            <li>While viewing any recipe video or post on Instagram, TikTok, or YouTube, tap the <strong>Share</strong> button.</li>
+                            <li>In the Android system share sheet, select <strong>Hobnote</strong>.</li>
+                            <li>Hobnote will automatically extract the ingredients, step-by-step directions, prep times, and servings into a clean, ad-free card.</li>
+                            <li>Alternatively, you can copy any recipe URL and tap <strong>"Import from URL"</strong> inside Hobnote.</li>
+                        </ol>
+                    </div>
                 </div>
 
-                <div style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px;">
-                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; color: var(--text);">
+                <div class="document-row">
+                    <h3>
                         How to get a free Google Gemini API key (BYOK)
                     </h3>
-                    <ol style="padding-left: 20px; color: var(--text-secondary); line-height: 1.7; display: flex; flex-direction: column; gap: 8px;">
-                        <li>Open <a href="https://aistudio.google.com/" target="_blank" rel="noopener" style="color: var(--primary);">Google AI Studio</a> in your browser and sign in with your Google Account.</li>
-                        <li>Click the blue <strong>"Get API key"</strong> button in the sidebar.</li>
-                        <li>Click <strong>"Create API key"</strong> and copy your key (starts with <code>AIzaSy...</code>).</li>
-                        <li>Open <strong>Hobnote</strong>, tap <strong>Settings > Kitchen Defaults > AI Provider & Model</strong>, paste your key, and tap <strong>Save</strong>. You now have direct, unmetered AI access!</li>
-                    </ol>
+                    <div class="document-copy">
+                        <ol>
+                            <li>Open <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a> in your browser and sign in with your Google Account.</li>
+                            <li>Click the blue <strong>"Get API key"</strong> button in the sidebar.</li>
+                            <li>Click <strong>"Create API key"</strong> and copy your key (starts with <code>AIzaSy...</code>).</li>
+                            <li>Open <strong>Hobnote</strong>, tap <strong>Settings > Kitchen Defaults > AI Provider & Model</strong>, paste your key, and tap <strong>Save</strong>. You now have direct, unmetered AI access!</li>
+                        </ol>
+                    </div>
                 </div>
 
-                <div style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px;">
-                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; color: var(--text);">
+                <div class="document-row">
+                    <h3>
                         Restoring your Pro Lifetime Unlock
                     </h3>
-                    <p style="color: var(--text-secondary); line-height: 1.7;">
-                        If you reinstall Hobnote or upgrade your phone, ensure you are logged into Google Play with the same Google Account used for your original purchase. In Hobnote, open <strong>Settings</strong> and tap <strong>"Restore Purchase"</strong>. Your lifetime Pro status will be restored immediately at no extra charge.
-                    </p>
+                    <div class="document-copy">
+                        <p>
+                            If you reinstall Hobnote or upgrade your phone, ensure you are logged into Google Play with the same Google Account used for your original purchase. In Hobnote, open <strong>Settings</strong> and tap <strong>"Restore Purchase"</strong>. Your lifetime Pro status will be restored immediately at no extra charge.
+                        </p>
+                    </div>
                 </div>
 
-                <div style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px;">
-                    <h3 style="font-size: 1.2rem; font-weight: 700; margin-bottom: 10px; color: var(--text);">
+                <div class="document-row">
+                    <h3>
                         Backing up and exporting your recipes
                     </h3>
-                    <p style="color: var(--text-secondary); line-height: 1.7;">
-                        Your recipes are yours to take with you. Go to <strong>Settings > Backup & Export</strong> to create a portable ZIP archive containing your full recipe database and photos. You can save this archive directly to Google Drive, an SD card, or local storage.
-                    </p>
+                    <div class="document-copy">
+                        <p>
+                            Your recipes are yours to take with you. Go to <strong>Settings > Backup & Export</strong> to create a portable ZIP archive containing your full recipe database and photos. You can save this archive directly to Google Drive, an SD card, or local storage.
+                        </p>
+                    </div>
                 </div>
 
             </div>
 
             <!-- FAQ -->
-            <h2 style="font-size: 1.8rem; font-weight: 800; margin-bottom: 20px;">
+            <h2 class="document-group-title">
                 Frequently Asked Questions
             </h2>
 
-            <div style="display: flex; flex-direction: column; gap: 16px;">
-                <details style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 24px;">
-                    <summary style="font-weight: 700; font-size: 1.05rem; cursor: pointer; color: var(--text);">Does Hobnote work offline without internet?</summary>
-                    <p style="margin-top: 12px; color: var(--text-secondary); line-height: 1.7;">
+            <div class="document-faq">
+                <details>
+                    <summary>Does Hobnote work offline without internet?</summary>
+                    <p>
                         Yes! All saved recipes, Cook Mode, kitchen timers, unit conversions, and meal planning work entirely on your device, from its internal SQLite database, without an internet connection. Only AI recipe extraction requires an internet connection.
                     </p>
                 </details>
 
-                <details style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 24px;">
-                    <summary style="font-weight: 700; font-size: 1.05rem; cursor: pointer; color: var(--text);">How does Hands-Free Cook Mode work?</summary>
-                    <p style="margin-top: 12px; color: var(--text-secondary); line-height: 1.7;">
+                <details>
+                    <summary>How does Hands-Free Cook Mode work?</summary>
+                    <p>
                         Cook Mode keeps your screen awake and displays large, high-contrast instruction cards. When speech recognition is active, you can simply say "Next step", "Previous step", or "Start timer" to navigate while your hands are covered in flour or cooking oil.
                     </p>
                 </details>
 
-                <details style="background: var(--bg-alt); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 24px;">
-                    <summary style="font-weight: 700; font-size: 1.05rem; cursor: pointer; color: var(--text);">Why is there a 5-import starter limit?</summary>
-                    <p style="margin-top: 12px; color: var(--text-secondary); line-height: 1.7;">
+                <details>
+                    <summary>Why is there a 5-import starter limit?</summary>
+                    <p>
                         Hobnote provides 5 free cloud AI imports upon installation so you can experience smart extraction instantly. To ensure ethical pricing with no recurring subscriptions, a single one-time Pro purchase of £4.99 unlocks unlimited imports forever using your own API key.
                     </p>
                 </details>
@@ -176,23 +182,23 @@
 
 <footer>
     <div class="container">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; padding: 40px 0; border-bottom: 1px solid var(--border);">
+        <div class="footer-main">
             <div>
-                <img src="images/hobnote-icon-512.png" width="40" height="40" style="border-radius: 10px;" alt="Hobnote Icon">
-                <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 8px;">
-                    Hobnote by Clear Thicket · Smart Local-First Kitchen Companion.
+                <img src="images/hobnote-icon-512.png" width="40" height="40" alt="Hobnote Icon">
+                <p>
+                    Hobnote by Clear Thicket<br>Smart Local-First Kitchen Companion.
                 </p>
             </div>
-            <ul style="display: flex; gap: 24px; list-style: none; flex-wrap: wrap;">
-                <li><a href="../index.html" style="color: var(--text-secondary); text-decoration: none;">Clear Thicket Studio</a></li>
-                <li><a href="index.html" style="color: var(--text-secondary); text-decoration: none;">Hobnote Home</a></li>
-                <li><a href="privacy.html" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a></li>
-                <li><a href="support.html" style="color: var(--text-secondary); text-decoration: none;">Support & FAQ</a></li>
+            <ul>
+                <li><a href="../index.html">Clear Thicket Studio</a></li>
+                <li><a href="index.html">Hobnote Home</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="support.html">Support & FAQ</a></li>
             </ul>
         </div>
-        <div style="padding: 24px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--text-muted); font-size: 0.82rem;">
+        <div class="footer-bottom">
             <p>© 2026 Clear Thicket. All rights reserved.</p>
-            <p>Support: <a href="mailto:hobnote@clearthicket.co.uk" style="color: var(--primary);">hobnote@clearthicket.co.uk</a></p>
+            <p>Support: <a href="mailto:hobnote@clearthicket.co.uk">hobnote@clearthicket.co.uk</a></p>
         </div>
     </div>
 </footer>

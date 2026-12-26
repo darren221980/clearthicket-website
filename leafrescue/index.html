@@ -32,6 +32,7 @@
 
     <link rel="stylesheet" href="../themes.css">
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../app-showcase.css">
 
     <!-- Structured Data -->
     <script type="application/ld+json">
@@ -59,20 +60,20 @@
     </script>
 </head>
 
-<body>
+<body class="app-showcase app-leafrescue">
 
 <a href="#main" class="skip-link">Skip to content</a>
 
 <header>
     <div class="container">
         <nav>
-            <div style="display: flex; align-items: center; gap: 16px;">
+            <div class="app-brand-group">
                 <a href="../index.html" class="studio-pill" title="Return to Clear Thicket Studio">
-                    ← Clear Thicket Studio
+                    Clear Thicket Studio
                 </a>
-                <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
-                    <img src="images/leafrescue-icon-512.png" width="34" height="34" style="border-radius: 8px;" alt="LeafRescue Icon">
-                    <span style="font-size: 1.3rem; font-weight: 800; color: #FFFFFF;">Leaf<span style="color: var(--primary);">Rescue</span></span>
+                <a href="index.html" class="logo">
+                    <img src="images/leafrescue-icon-512.png" width="34" height="34" alt="LeafRescue Icon">
+                    <span class="app-wordmark">LeafRescue</span>
                 </a>
             </div>
 
@@ -95,89 +96,86 @@
 <main id="main" tabindex="-1">
 
     <!-- HERO -->
-    <section class="hero hero-compact">
-        <div class="container">
-            <h1>
-                Photograph a sick leaf. Find out what's wrong.
-            </h1>
-
-            <p>
-                Brown tips, yellow patches, drooping stems: photograph the leaf and LeafRescue tells you the likely cause,
-                how serious it is and what to do next, then reminds you when to water.
-                It uses Google Gemini with your own free key.
-            </p>
-
-            <p class="availability">
-                On Google Play · Free to try · £4.99 once for unlimited scans
-            </p>
-
-            <div class="buttons">
-                <a href="https://play.google.com/store/apps/details?id=com.clearthicket.leafrescue" class="btn btn-primary">
-                    Get it on Google Play
-                </a>
-                <a href="#preview" class="btn btn-secondary">
-                    See how it works
-                </a>
+    <section class="hero app-hero">
+        <div class="container app-hero-layout">
+            <div class="app-hero-copy">
+                <h1>Find out what ails your plant.</h1>
+                <p class="app-hero-lead">Photograph a sick leaf and get clear care advice.</p>
+                <ul class="app-availability" aria-label="Availability">
+                    <li>On Google Play</li>
+                    <li>Free to try</li>
+                        <li>£4.99 once for unlimited scans</li>
+                </ul>
+                <div class="buttons">
+                    <a href="https://play.google.com/store/apps/details?id=com.clearthicket.leafrescue" class="btn btn-primary">
+                        Get it on Google Play
+                    </a>
+                    <a href="#preview" class="btn btn-secondary">
+                        See how it works
+                    </a>
+                </div>
             </div>
-
-            <div class="store-shot hero-screen">
-                <img src="images/store-watering.jpg" width="640" height="1138" alt="LeafRescue garden: plant photos marked sick or healthy, each with a watering tick">
-            </div>
+            <figure class="app-hero-art" data-kind="product">
+                <img src="images/store-watering.jpg" width="640" height="1138" fetchpriority="high" alt="LeafRescue garden: plant photos marked sick or healthy, each with a watering tick">
+            </figure>
         </div>
     </section>
 
     <!-- CORE VALUE CARDS -->
-    <section id="features" class="pt-4 pb-4">
+    <section id="features" class="app-section">
         <div class="container">
-            <div class="section-header text-center">
+            <div class="app-section-heading">
                 <h2 class="section-title">What it does</h2>
+                <p class="app-section-intro">Brown tips, yellow patches, drooping stems: photograph the leaf and LeafRescue tells you the likely cause,
+                how serious it is and what to do next, then reminds you when to water.
+                It uses Google Gemini with your own free key.</p>
             </div>
 
-            <div class="philosophy-grid">
+            <div class="app-feature-rows">
 
-                <div class="philosophy-card">
-                    <h3 class="philosophy-title">Diagnosis from a photo</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row">
+                    <h3 class="app-feature-title">Diagnosis from a photo</h3>
+                    <p class="app-feature-description">
                         Uses Google Gemini to look at leaf discolouration, fungal spots, pest damage
                         and stress from light, water or temperature.
                     </p>
                 </div>
 
-                <div class="philosophy-card">
-                    <h3 class="philosophy-title">What to do next</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row">
+                    <h3 class="app-feature-title">What to do next</h3>
+                    <p class="app-feature-description">
                         Get clear step-by-step triage: should you isolate the plant, trim foliage, adjust drainage,
                         or spray neem oil? Plain steps, no jargon.
                     </p>
                 </div>
 
-                <div class="philosophy-card">
-                    <h3 class="philosophy-title">Watering reminders</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row">
+                    <h3 class="app-feature-title">Watering reminders</h3>
+                    <p class="app-feature-description">
                         Once a day, LeafRescue checks your plants and sends a notification
                         on the morning one needs watering.
                     </p>
                 </div>
 
-                <div class="philosophy-card">
-                    <h3 class="philosophy-title">Your own Gemini key</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row">
+                    <h3 class="app-feature-title">Your own Gemini key</h3>
+                    <p class="app-feature-description">
                         Add your own free Gemini key. It is encrypted on your phone with the Android Keystore.
                         Photos go straight from your phone to Google; there is no Clear Thicket server in between.
                     </p>
                 </div>
 
-                <div class="philosophy-card">
-                    <h3 class="philosophy-title">Backup and restore</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row">
+                    <h3 class="app-feature-title">Backup and restore</h3>
+                    <p class="app-feature-description">
                         Export your entire plant collection and care logs to a single JSON file.
                         Save directly to Google Drive or local storage and restore anytime.
                     </p>
                 </div>
 
-                <div class="philosophy-card">
-                    <h3 class="philosophy-title">£4.99 once</h3>
-                    <p class="philosophy-desc">
+                <div class="app-feature-row">
+                    <h3 class="app-feature-title">£4.99 once</h3>
+                    <p class="app-feature-description">
                         5 free scans to start. Pay £4.99 once for unlimited scans. No subscription.
                     </p>
                 </div>
@@ -187,21 +185,19 @@
     </section>
 
     <!-- VISUAL APP PREVIEW SPLIT SECTIONS -->
-    <section id="preview" class="pt-4 pb-4" style="background: var(--bg-alt); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <section id="preview" class="app-section">
         <div class="container">
 
-            <div class="section-header text-center">
+            <div class="app-section-heading">
                 <h2 class="section-title">How it works</h2>
             </div>
 
             <!-- ROW 1: DIAGNOSIS -->
-            <div class="feature-split">
+            <div class="app-preview-entry">
                 <div>
-                    <span class="status-badge status-live">Step 1: Diagnose</span>
-                    <h3 style="font-size: 2rem; font-weight: 800; margin: 12px 0 16px;">
-                        Point, Snap & Understand
+                    <h3>Step 1. Point, Snap & Understand
                     </h3>
-                    <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 20px;">
+                    <p>
                         Take a photo of any sick or discoloured leaf with your camera or import one from your photo gallery.
                         LeafRescue instantly breaks down the condition:
                     </p>
@@ -217,19 +213,17 @@
                         </li>
                     </ul>
                 </div>
-                <div class="store-shot">
+                <figure class="app-preview-art" data-kind="product">
                     <img src="images/store-diagnosis.jpg" width="640" height="1138" loading="lazy" alt="LeafRescue diagnosis for a Windmill Palm: condition, watering schedule and treatment steps">
-                </div>
+                </figure>
             </div>
 
             <!-- ROW 2: MY GARDEN -->
-            <div class="feature-split reverse">
+            <div class="app-preview-entry">
                 <div>
-                    <span class="status-badge status-live">Step 2: Care & Track</span>
-                    <h3 style="font-size: 2rem; font-weight: 800; margin: 12px 0 16px;">
-                        Keep Your Entire Jungle Thriving
+                    <h3>Step 2. Keep Your Entire Jungle Thriving
                     </h3>
-                    <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 20px;">
+                    <p>
                         Review your diagnosis and save the plant to "My Garden".
                         The app tracks dynamic watering intervals and displays actionable status indicators:
                     </p>
@@ -245,19 +239,17 @@
                         </li>
                     </ul>
                 </div>
-                <div class="store-shot">
+                <figure class="app-preview-art" data-kind="product">
                     <img src="images/store-reminders.jpg" width="640" height="1138" loading="lazy" alt="LeafRescue settings: a daily watering alert at a time you choose">
-                </div>
+                </figure>
             </div>
 
             <!-- ROW 3: DETAIL & HISTORY -->
-            <div class="feature-split">
+            <div class="app-preview-entry">
                 <div>
-                    <span class="status-badge status-live">Step 3: Recovery</span>
-                    <h3 style="font-size: 2rem; font-weight: 800; margin: 12px 0 16px;">
-                        Deep Plant Profiles & Care History
+                    <h3>Step 3. Deep Plant Profiles & Care History
                     </h3>
-                    <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 20px;">
+                    <p>
                         Review every past diagnosis and botanical prescription. Keep custom care notes,
                         monitor sunlight preferences, and see how your companion recovers over time.
                     </p>
@@ -270,19 +262,17 @@
                         </li>
                     </ul>
                 </div>
-                <div class="store-shot">
+                <figure class="app-preview-art" data-kind="product">
                     <img src="images/store-plant-detail.jpg" width="640" height="1138" loading="lazy" alt="LeafRescue plant page for a Variegated Wintercreeper: health, watering and sunlight">
-                </div>
+                </figure>
             </div>
 
             <!-- ROW 4: SETTINGS & BACKUP -->
-            <div class="feature-split reverse">
+            <div class="app-preview-entry">
                 <div>
-                    <span class="status-badge status-live">Step 4: Peace of Mind</span>
-                    <h3 style="font-size: 2rem; font-weight: 800; margin: 12px 0 16px;">
-                        Total Privacy, Alerts & Backup
+                    <h3>Step 4. Total Privacy, Alerts & Backup
                     </h3>
-                    <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 20px;">
+                    <p>
                         Everything is under your control:
                     </p>
                     <ul class="app-features-list">
@@ -297,27 +287,28 @@
                         </li>
                     </ul>
                 </div>
-                <div class="store-shot">
+                <figure class="app-preview-art" data-kind="product">
                     <img src="images/store-privacy.jpg" width="640" height="1138" loading="lazy" alt="LeafRescue settings: Google Drive backup, file export and your own Gemini key">
-                </div>
+                </figure>
             </div>
 
         </div>
     </section>
 
     <!-- PRICING BANNER -->
-    <section id="pricing" class="pt-4 pb-4">
+    <section id="pricing" class="app-section">
         <div class="container">
-            <div class="pricing-banner">
-                <div class="price-tag">£4.99</div>
-                <div class="price-sub">One-Time Pro Unlock · Free to Download · No Recurring Bills</div>
-                <p style="color: var(--text-secondary); max-width: 540px; margin: 0 auto 24px; line-height: 1.6;">
+            <div class="app-price-layout">
+                <div class="app-price-amount">£4.99</div>
+                <h2 class="app-price-heading">One-time Pro purchase</h2>
+                <p class="app-price-terms">Free to download. No recurring bills.</p>
+                <p>
                     Every installation comes with <strong>5 free full AI diagnoses</strong>.
-                    Unlock unlimited diagnoses and lifetime watering alerts with a single one-time purchase.
+                    Get unlimited diagnoses and lifetime watering alerts with a one-time purchase.
                 </p>
-                <div style="display: inline-flex; gap: 16px; flex-wrap: wrap; justify-content: center;">
+                <div>
                     <a href="https://play.google.com/store/apps/details?id=com.clearthicket.leafrescue" class="btn btn-primary">
-                        Get LeafRescue on Google Play
+                        Get it on Google Play
                     </a>
                 </div>
             </div>
@@ -325,50 +316,50 @@
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="pt-4 pb-4" style="background: var(--bg-alt); border-top: 1px solid var(--border);">
-        <div class="container" style="max-width: 820px;">
-            <div class="section-header text-center">
+    <section id="faq" class="app-section">
+        <div class="container">
+            <div class="app-section-heading">
                 <h2 class="section-title">Questions</h2>
             </div>
 
-            <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 36px;">
+            <div class="app-faq-list">
 
-                <details style="background: var(--surface); padding: 20px 24px; border-radius: var(--radius); border: 1px solid var(--border);">
-                    <summary style="font-weight: 700; color: var(--text); cursor: pointer; font-size: 1.05rem;">
+                <details>
+                    <summary>
                         Why do I need a Google Gemini API key?
                     </summary>
-                    <p style="color: var(--text-secondary); margin-top: 12px; line-height: 1.6; font-size: 0.95rem;">
+                    <p>
                         LeafRescue sends your photo straight from your phone to Google Gemini, using your own key.
                         That way there are no servers of mine to pay for, and no subscription to cover them.
-                        You can get a free key in 30 seconds from <a href="https://aistudio.google.com/" target="_blank" rel="noopener" style="color: var(--primary);">Google AI Studio</a>.
+                        You can get a free key in 30 seconds from <a href="https://aistudio.google.com/" target="_blank" rel="noopener">Google AI Studio</a>.
                     </p>
                 </details>
 
-                <details style="background: var(--surface); padding: 20px 24px; border-radius: var(--radius); border: 1px solid var(--border);">
-                    <summary style="font-weight: 700; color: var(--text); cursor: pointer; font-size: 1.05rem;">
+                <details>
+                    <summary>
                         Is my API key safe on my device?
                     </summary>
-                    <p style="color: var(--text-secondary); margin-top: 12px; line-height: 1.6; font-size: 0.95rem;">
+                    <p>
                         Yes. LeafRescue encrypts your key using the hardware-backed <strong>Android Keystore system (AES-256-GCM)</strong>.
                         It is only ever sent to Google, with each request, and never to Clear Thicket or anyone else.
                     </p>
                 </details>
 
-                <details style="background: var(--surface); padding: 20px 24px; border-radius: var(--radius); border: 1px solid var(--border);">
-                    <summary style="font-weight: 700; color: var(--text); cursor: pointer; font-size: 1.05rem;">
+                <details>
+                    <summary>
                         How do watering notifications work?
                     </summary>
-                    <p style="color: var(--text-secondary); margin-top: 12px; line-height: 1.6; font-size: 0.95rem;">
+                    <p>
                         Once every 24 hours, LeafRescue checks your saved plants in the background and sends
                         a notification if any plant is due or overdue for watering.
                     </p>
                 </details>
 
-                <details style="background: var(--surface); padding: 20px 24px; border-radius: var(--radius); border: 1px solid var(--border);">
-                    <summary style="font-weight: 700; color: var(--text); cursor: pointer; font-size: 1.05rem;">
+                <details>
+                    <summary>
                         What happens if I change or lose my phone?
                     </summary>
-                    <p style="color: var(--text-secondary); margin-top: 12px; line-height: 1.6; font-size: 0.95rem;">
+                    <p>
                         You can export a JSON backup of your garden to Google Drive or local storage at any time via Settings.
                         On your new phone, simply install LeafRescue, tap "Restore Backup", and restore your Pro purchase
                         via Google Play with a single tap.
@@ -383,23 +374,23 @@
 
 <footer>
     <div class="container">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; padding: 40px 0; border-bottom: 1px solid var(--border);">
+        <div class="app-footer-main">
             <div>
-                <img src="images/leafrescue-icon-512.png" width="40" height="40" style="border-radius: 10px;" alt="LeafRescue Icon">
-                <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 8px;">
-                    LeafRescue by Clear Thicket · Native AI Plant Care.
+                <img src="images/leafrescue-icon-512.png" width="40" height="40" alt="LeafRescue Icon">
+                <p>
+                    LeafRescue by Clear Thicket. Native AI Plant Care.
                 </p>
             </div>
-            <ul style="display: flex; gap: 24px; list-style: none; flex-wrap: wrap;">
-                <li><a href="../index.html" style="color: var(--text-secondary); text-decoration: none;">Clear Thicket Studio</a></li>
-                <li><a href="index.html" style="color: var(--text-secondary); text-decoration: none;">LeafRescue Home</a></li>
-                <li><a href="privacy.html" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a></li>
-                <li><a href="support.html" style="color: var(--text-secondary); text-decoration: none;">Support & FAQ</a></li>
+            <ul>
+                <li><a href="../index.html">Clear Thicket Studio</a></li>
+                <li><a href="index.html">LeafRescue Home</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="support.html">Support & FAQ</a></li>
             </ul>
         </div>
-        <div style="padding: 24px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--text-muted); font-size: 0.82rem;">
+        <div class="app-footer-meta">
             <p>© 2026 Clear Thicket. All rights reserved.</p>
-            <p>Support: <a href="mailto:leafrescue@clearthicket.co.uk" style="color: var(--primary);">leafrescue@clearthicket.co.uk</a></p>
+            <p>Support: <a href="mailto:leafrescue@clearthicket.co.uk">leafrescue@clearthicket.co.uk</a></p>
         </div>
     </div>
 </footer>

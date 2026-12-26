@@ -30,20 +30,21 @@
 
     <link rel="stylesheet" href="../themes.css">
     <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../document.css">
 </head>
 
-<body>
+<body class="document-site">
 
 <a href="#main" class="skip-link">Skip to content</a>
 
 <header>
     <div class="container">
         <nav>
-            <div style="display: flex; align-items: center; gap: 16px;">
-                <a href="../index.html" class="studio-pill">← Clear Thicket Studio</a>
-                <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
-                    <img src="images/leafrescue-icon-512.png" width="34" height="34" style="border-radius: 8px;" alt="LeafRescue Icon">
-                    <span style="font-size: 1.3rem; font-weight: 800; color: #FFFFFF;">Leaf<span style="color: var(--primary);">Rescue</span></span>
+            <div class="app-brand">
+                <a href="../index.html" class="studio-pill">Clear Thicket Studio</a>
+                <a href="index.html" class="logo">
+                    <img src="images/leafrescue-icon-512.png" width="34" height="34" alt="LeafRescue Icon">
+                    <span>Leaf<span>Rescue</span></span>
                 </a>
             </div>
 
@@ -55,7 +56,7 @@
                 <li><a href="index.html#features">Features</a></li>
                 <li><a href="index.html#preview">Preview</a></li>
                 <li><a href="index.html#pricing">Pricing</a></li>
-                <li><a href="privacy.html" class="active" style="color: var(--primary);">Privacy</a></li>
+                <li><a href="privacy.html" class="active" aria-current="page">Privacy</a></li>
                 <li><a href="support.html">Support</a></li>
             </ul>
         </nav>
@@ -64,117 +65,131 @@
 
 <main id="main" tabindex="-1">
 
-    <section class="reveal pt-4 pb-4">
-        <div class="container" style="max-width: 860px;">
-            <div class="badge">
-                Official Privacy Policy
+    <section class="document-page reveal">
+        <div class="container">
+            <div class="document-heading">
+                <h1>Privacy Policy for LeafRescue</h1>
+                <div class="document-meta">
+                    <p>Official Privacy Policy</p>
+                    <p class="document-meta-items"><span>Effective Date: 25 November 2026</span>
+                    <span>Application ID: <code>com.clearthicket.leafrescue</code></span></p>
+                </div>
             </div>
 
-            <h1 style="font-size: 2.6rem; font-weight: 800; margin: 16px 0 12px;">
-                Privacy Policy for LeafRescue
-            </h1>
-            <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 36px;">
-                Effective Date: 25 November 2026 · Application ID: <code>com.clearthicket.leafrescue</code>
-            </p>
-
-            <div style="background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 36px; margin-bottom: 40px;">
-                <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 12px; color: var(--text);">
+            <div class="document-summary">
+                <h2>
                     Summary: 100% Client-Side BYOK Architecture
-                </h3>
-                <p style="color: var(--text-secondary); line-height: 1.7;">
-                    LeafRescue is built from the ground up to respect user privacy. 
-                    <strong>Clear Thicket does not operate backend servers that store your plant photos, garden records, or API credentials.</strong> 
+                </h2>
+                <p>
+                    LeafRescue is built from the ground up to respect user privacy.
+                    <strong>Clear Thicket does not operate backend servers that store your plant photos, garden records, or API credentials.</strong>
                     All data is stored locally on your device, and AI requests are sent directly from your device to Google Gemini using your personal API key.
                 </p>
             </div>
 
-            <div style="display: flex; flex-direction: column; gap: 32px; color: var(--text-secondary); line-height: 1.75;">
+            <div class="document-rows">
 
-                <div>
-                    <h2 style="font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 10px;">1. Information We Do NOT Collect</h2>
-                    <p>
-                        We do not collect, harvest, or transmit your name, physical address, email address, phone number, location coordinates, contacts, or photos to Clear Thicket. 
-                        We do not include third-party advertising SDKs, data broker tracking libraries, or analytics SDKs in LeafRescue.
-                    </p>
+                <div class="document-row">
+                    <h2>1. Information We Do NOT Collect</h2>
+                    <div class="document-copy">
+                        <p>
+                            We do not collect, harvest, or transmit your name, physical address, email address, phone number, location coordinates, contacts, or photos to Clear Thicket.
+                            We do not include third-party advertising SDKs, data broker tracking libraries, or analytics SDKs in LeafRescue.
+                        </p>
+                    </div>
                 </div>
 
-                <div>
-                    <h2 style="font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 10px;">2. Device Permissions Used by LeafRescue</h2>
-                    <ul style="padding-left: 20px; display: flex; flex-direction: column; gap: 8px;">
-                        <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used only when you choose to take a photo of a sick leaf within the app for diagnostic analysis. Photos are processed in memory and stored locally in private app storage.</li>
-                        <li><strong>Notifications (<code>android.permission.POST_NOTIFICATIONS</code>):</strong> Used on Android 13+ devices solely to deliver local daily watering reminders when plants in your local garden are due for care.</li>
-                        <li><strong>Internet (<code>android.permission.INTERNET</code>):</strong> Used exclusively to make direct HTTPS calls to Google Gemini's multimodal API (<code>generativelanguage.googleapis.com</code>) and to connect to Google Play Billing services.</li>
-                    </ul>
+                <div class="document-row">
+                    <h2>2. Device Permissions Used by LeafRescue</h2>
+                    <div class="document-copy">
+                        <ul>
+                            <li><strong>Camera (<code>android.permission.CAMERA</code>):</strong> Used only when you choose to take a photo of a sick leaf within the app for diagnostic analysis. Photos are processed in memory and stored locally in private app storage.</li>
+                            <li><strong>Notifications (<code>android.permission.POST_NOTIFICATIONS</code>):</strong> Used on Android 13+ devices solely to deliver local daily watering reminders when plants in your local garden are due for care.</li>
+                            <li><strong>Internet (<code>android.permission.INTERNET</code>):</strong> Used exclusively to make direct HTTPS calls to Google Gemini's multimodal API (<code>generativelanguage.googleapis.com</code>) and to connect to Google Play Billing services.</li>
+                        </ul>
+                    </div>
                 </div>
 
-                <div>
-                    <h2 style="font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 10px;">3. Bring Your Own Key (BYOK) & Google Gemini AI</h2>
-                    <p>
-                        To perform plant diagnoses, you provide your own Google Gemini API key obtained from Google AI Studio. 
-                        Your API key is stored securely in the hardware-backed <strong>Android Keystore system</strong> with <strong>AES-256-GCM encryption</strong>. 
-                        When you perform a scan, the leaf image and diagnostic prompt are sent via direct HTTPS from your phone to Google. 
-                        This transmission is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener" style="color: var(--primary);">Google's Privacy Policy</a>. 
-                        Clear Thicket never sees, intercepts, or retains your API key or inference content.
-                    </p>
+                <div class="document-row">
+                    <h2>3. Bring Your Own Key (BYOK) & Google Gemini AI</h2>
+                    <div class="document-copy">
+                        <p>
+                            To perform plant diagnoses, you provide your own Google Gemini API key obtained from Google AI Studio.
+                            Your API key is stored securely in the hardware-backed <strong>Android Keystore system</strong> with <strong>AES-256-GCM encryption</strong>.
+                            When you perform a scan, the leaf image and diagnostic prompt are sent via direct HTTPS from your phone to Google.
+                            This transmission is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+                            Clear Thicket never sees, intercepts, or retains your API key or inference content.
+                        </p>
+                    </div>
                 </div>
 
-                <div>
-                    <h2 style="font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 10px;">4. In-App Purchases (Google Play Billing)</h2>
-                    <p>
-                        Purchases (such as the one-time Pro Lifetime Unlock) are processed directly by <strong>Google Play Billing</strong>. 
-                        Clear Thicket does not receive or store your credit card, debit card, or banking details. 
-                        Google handles all financial transactions under Google Play terms of service.
-                    </p>
+                <div class="document-row">
+                    <h2>4. In-App Purchases (Google Play Billing)</h2>
+                    <div class="document-copy">
+                        <p>
+                            Purchases (such as the one-time Pro Lifetime Unlock) are processed directly by <strong>Google Play Billing</strong>.
+                            Clear Thicket does not receive or store your credit card, debit card, or banking details.
+                            Google handles all financial transactions under Google Play terms of service.
+                        </p>
+                    </div>
                 </div>
 
-                <div>
-                    <h2 style="font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 10px;">5. Garden Backup & Local Storage</h2>
-                    <p>
-                        Your garden data (plant species, nicknames, watering intervals, care history) is stored in a private local SQLite database on your device (Room). 
-                        When using the Garden Backup feature, the app generates a standard JSON file and uses the native Android Storage Access Framework (SAF) 
-                        to let you choose where to save it (e.g., Google Drive, local storage, or Downloads). 
-                        Clear Thicket cannot access your external storage or files.
-                    </p>
-                    <p>
-                        <strong>Google Drive backup (optional).</strong> If you choose to connect Google Drive in Settings, you sign in with your Google account
-                        and the app asks only for access to the files it creates (the <code>drive.file</code> permission). When you tap Back up to Google Drive,
-                        the app uploads a JSON backup of your garden, including your plant photos, straight from your phone to a "LeafRescue Backups" folder in
-                        your own Google Drive. It does not pass through Clear Thicket servers, and Clear Thicket cannot see it. Google stores these files under
-                        Google's own terms and privacy policy. You can disconnect Google Drive in Settings at any time.
-                    </p>
+                <div class="document-row">
+                    <h2>5. Garden Backup & Local Storage</h2>
+                    <div class="document-copy">
+                        <p>
+                            Your garden data (plant species, nicknames, watering intervals, care history) is stored in a private local SQLite database on your device (Room).
+                            When using the Garden Backup feature, the app generates a standard JSON file and uses the native Android Storage Access Framework (SAF)
+                            to let you choose where to save it (e.g., Google Drive, local storage, or Downloads).
+                            Clear Thicket cannot access your external storage or files.
+                        </p>
+                        <p>
+                            <strong>Google Drive backup (optional).</strong> If you choose to connect Google Drive in Settings, you sign in with your Google account
+                            and the app asks only for access to the files it creates (the <code>drive.file</code> permission). When you tap Back up to Google Drive,
+                            the app uploads a JSON backup of your garden, including your plant photos, straight from your phone to a "LeafRescue Backups" folder in
+                            your own Google Drive. It does not pass through Clear Thicket servers, and Clear Thicket cannot see it. Google stores these files under
+                            Google's own terms and privacy policy. You can disconnect Google Drive in Settings at any time.
+                        </p>
+                    </div>
                 </div>
 
-                <div>
-                    <h2 style="font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 10px;">6. Data Retention & Deletion</h2>
-                    <p>
-                        Your data is stored on your device, and also in your own Google Drive if you turn on Google Drive backup:
-                    </p>
-                    <ul style="padding-left: 20px; display: flex; flex-direction: column; gap: 8px;">
-                        <li>You can clear your Gemini API key or reset scans directly in the app's Settings screen.</li>
-                        <li>Uninstalling the app immediately and permanently erases all locally saved plants, care notes, database records, and encrypted Keystore preferences.</li>
-                        <li>Uninstalling does not remove backups saved to your Google Drive. Delete them in Google Drive (the "LeafRescue Backups" folder), and use Disconnect in the app's Settings to stop further uploads.</li>
-                    </ul>
+                <div class="document-row">
+                    <h2>6. Data Retention & Deletion</h2>
+                    <div class="document-copy">
+                        <p>
+                            Your data is stored on your device, and also in your own Google Drive if you turn on Google Drive backup:
+                        </p>
+                        <ul>
+                            <li>You can clear your Gemini API key or reset scans directly in the app's Settings screen.</li>
+                            <li>Uninstalling the app immediately and permanently erases all locally saved plants, care notes, database records, and encrypted Keystore preferences.</li>
+                            <li>Uninstalling does not remove backups saved to your Google Drive. Delete them in Google Drive (the "LeafRescue Backups" folder), and use Disconnect in the app's Settings to stop further uploads.</li>
+                        </ul>
+                    </div>
                 </div>
 
-                <div>
-                    <h2 style="font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 10px;">7. Children's Privacy</h2>
-                    <p>
-                        LeafRescue is a general-audience plant care tool and is not directed at children under the age of 13. 
-                        We do not knowingly collect personal information from children.
-                    </p>
+                <div class="document-row">
+                    <h2>7. Children's Privacy</h2>
+                    <div class="document-copy">
+                        <p>
+                            LeafRescue is a general-audience plant care tool and is not directed at children under the age of 13.
+                            We do not knowingly collect personal information from children.
+                        </p>
+                    </div>
                 </div>
 
-                <div>
-                    <h2 style="font-size: 1.4rem; font-weight: 700; color: var(--text); margin-bottom: 10px;">8. Contact Information</h2>
-                    <p>
-                        If you have any questions or feedback regarding this Privacy Policy or your data, please contact:
-                    </p>
-                    <p style="margin-top: 8px;">
-                        <strong>Clear Thicket</strong><br>
-                        Developer: Darren Bromwich<br>
-                        Email: <a href="mailto:leafrescue@clearthicket.co.uk" style="color: var(--primary);">leafrescue@clearthicket.co.uk</a><br>
-                        Website: <a href="https://clearthicket.co.uk" style="color: var(--primary);">https://clearthicket.co.uk</a>
-                    </p>
+                <div class="document-row">
+                    <h2>8. Contact Information</h2>
+                    <div class="document-copy">
+                        <p>
+                            If you have any questions or feedback regarding this Privacy Policy or your data, please contact:
+                        </p>
+                        <p>
+                            <strong>Clear Thicket</strong><br>
+                            Developer: Darren Bromwich<br>
+                            Email: <a href="mailto:leafrescue@clearthicket.co.uk">leafrescue@clearthicket.co.uk</a><br>
+                            Website: <a href="https://clearthicket.co.uk">https://clearthicket.co.uk</a>
+                        </p>
+                    </div>
                 </div>
 
             </div>
@@ -186,23 +201,23 @@
 
 <footer>
     <div class="container">
-        <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 24px; padding: 40px 0; border-bottom: 1px solid var(--border);">
+        <div class="footer-main">
             <div>
-                <img src="images/leafrescue-icon-512.png" width="40" height="40" style="border-radius: 10px;" alt="LeafRescue Icon">
-                <p style="color: var(--text-muted); font-size: 0.88rem; margin-top: 8px;">
-                    LeafRescue by Clear Thicket · Native AI Plant Care.
+                <img src="images/leafrescue-icon-512.png" width="40" height="40" alt="LeafRescue Icon">
+                <p>
+                    LeafRescue by Clear Thicket<br>Native AI Plant Care.
                 </p>
             </div>
-            <ul style="display: flex; gap: 24px; list-style: none; flex-wrap: wrap;">
-                <li><a href="../index.html" style="color: var(--text-secondary); text-decoration: none;">Clear Thicket Studio</a></li>
-                <li><a href="index.html" style="color: var(--text-secondary); text-decoration: none;">LeafRescue Home</a></li>
-                <li><a href="privacy.html" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a></li>
-                <li><a href="support.html" style="color: var(--text-secondary); text-decoration: none;">Support & FAQ</a></li>
+            <ul>
+                <li><a href="../index.html">Clear Thicket Studio</a></li>
+                <li><a href="index.html">LeafRescue Home</a></li>
+                <li><a href="privacy.html">Privacy Policy</a></li>
+                <li><a href="support.html">Support & FAQ</a></li>
             </ul>
         </div>
-        <div style="padding: 24px 0; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--text-muted); font-size: 0.82rem;">
+        <div class="footer-bottom">
             <p>© 2026 Clear Thicket. All rights reserved.</p>
-            <p>Support: <a href="mailto:leafrescue@clearthicket.co.uk" style="color: var(--primary);">leafrescue@clearthicket.co.uk</a></p>
+            <p>Support: <a href="mailto:leafrescue@clearthicket.co.uk">leafrescue@clearthicket.co.uk</a></p>
         </div>
     </div>
 </footer>
