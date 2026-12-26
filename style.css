@@ -138,7 +138,6 @@ details[open] summary { margin-bottom: var(--space-md); }
 .app-art img { max-height: 430px; max-width: 100%; width: auto; height: auto; object-fit: contain; border-radius: var(--radius); }
 .app-art .app-art-wide { width: 100%; }
 .app-art .app-art-icon { width: min(68%, 260px); }
-.app-art .app-art-run { max-height: 420px; width: auto; }
 
 .studio-principles { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: var(--gap-columns); align-items: start; }
 .philosophy-grid { display: grid; }
